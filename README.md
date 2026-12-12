@@ -9,6 +9,9 @@
 | 2 | **Huỳnh Trung Tín** | `524K0033` | `524k0033@student.tdtu.edu.vn` |
 | 3 | **Phan Nguyễn Thảo Như** | `524V0007` | `524v0007@student.tdtu.edu.vn` |
 
+### Video demo
+[Xem video demo dự án trên Google Drive](https://drive.google.com/drive/folders/185pG6-bDHHZxst_yDEqfQFXf4_deQE16)
+
 ### Tài khoản đăng nhập & MSSV dùng khi Demo (mật khẩu chung: `Password@123`, username không phân biệt hoa/thường):
 | Username | Password | Họ và tên | Email nhận OTP | Số dư |
 | :--- | :--- | :--- | :--- | ---: |
